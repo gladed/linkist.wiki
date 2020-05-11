@@ -12,7 +12,7 @@ Linkist automatically generates permanent, unique-looking identifiers which allo
 
 ## Why not use `[[202006041255]]` or `[[my link name]]` style identifiers like other Zettelkasten systems?
 
-Link IDs are _identifiers_. An ID is not a name, title, contextual hint, or a presentation of metadata. Link IDs are only there to connect ideas, so the shorter and more random-looking, the better.
+Link IDs are permanent identifiers. An ID is not a name title, contextual hint, or a presentation of metadata because all of these can and should be able to change. Link IDs are only there to connect ideas, so the shorter and more random-looking, the better.
 
 ## Why [Atom](https://atom.io/)?
 
