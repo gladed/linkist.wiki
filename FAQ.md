@@ -12,16 +12,28 @@ Linkist automatically generates permanent, unique-looking identifiers which allo
 
 ## Why not use `[[202006041255]]` or `[[my link name]]` style identifiers like other Zettelkasten systems?
 
-Link IDs are permanent identifiers. An ID is not a name title, contextual hint, or a presentation of metadata because all of these can and should be able to change. Link IDs are only there to connect ideas, so the shorter and more random-looking, the better.
+You will see many arguments amongst Zettelkasten users about the correct link content and format. That's because they cannot decide whether a link should be descriptive, permanent, date-inclusive, topical, ...
 
-## Why [Atom](https://atom.io/)?
+Linkist sidesteps this debate by going back very closely to Niklas Luhmann's original system as documented in [Sönke Ahrens](https://amzn.to/2vi6Sm9) book. Each of Luhmann's thousands of notes had a permanent identifier like `21/3d7a7` which is used only for finding and referencing other notes. Linkist link IDs serve the same function.
 
-* It runs well on all desktop platforms
-* It is easily customized and extended with other complementary features (for example try https://atom.io/packages/markdown-preview-enhanced)
-* It's reasonably fast
-* It's easy to learn and use
+By using the very common Markdown link format `[description](link)` we can give a link whatever descriptive name we like, without breaking it. Links can appear or be moved anywhere in a workspace, and remain useful. It's the best of all worlds.
 
-## Why Markdown?
+## Why [VS Code](https://atom.io/)?
 
-* Plain text files written in a Markdown style will still be readable on any operating system or platform in 250 years.
-* You can use `pandoc` to convert to other formats if you like.
+* It runs well on all desktop platforms.
+* It is easily customized and extended.
+* It's reasonably fast and responsive.
+* It's easy to learn and use.
+* It's well supported by Microsoft and an active community.
+
+## Why not [Atom](https://atom.io/)?
+
+Early versions of this plugin were written for Atom, but VS Code is the future for desktop-based electron editors.
+
+## Why [Markdown](https://guides.github.com/features/mastering-markdown/)?
+
+* Plain text files are readable on every computing platform and will continue to be readable for many lifetimes.
+* Markdown format is easy to read and write.
+* You can use `pandoc` or other tools easily convert to other formats if you like.
+* Command line tools can be used to search and manipulate content
+
