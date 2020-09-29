@@ -14,6 +14,6 @@ If there is no link starting on a `#` then Linkist has nowhere to go when you at
 
 ## Weak Link (Info)
 
-![fewlinks](https://user-images.githubusercontent.com/53379/94511890-718f3200-01cf-11eb-8812-d803e54cbacb.png)
+![fewlinks](https://user-images.githubusercontent.com/53379/94511984-b9ae5480-01cf-11eb-9ca7-7d25ec015b1a.png)
 
 Links are more valuable when they are connected to other notes. To resolve this, create links to it in other places.
